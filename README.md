@@ -1,6 +1,6 @@
 ## pydbsprocket-data-indexers
 
-Extends [pydbsprocket](https://github.com/...) with named field indexing for RefCursor data output.
+Extends [pydbsprocket](https://github.com/the-code-guy-yt/pydbsprocket) with named field indexing for RefCursor data output.
 
 ## Why pydbsprocket-data-indexers?
 
@@ -9,6 +9,17 @@ are via direct integer indexing. This is ideal for high-throughput pipelines but
 application code brittle and hard to maintain.
 
 This package adds named field access without sacrificing the underlying tuple performance:
+
+## Installation
+pip
+```bash
+pip install git+https://github.com/the-code-guy-yt/pydbsprocket-data-indexers.git
+```
+
+uv
+```bash
+uv add git+https://github.com/the-code-guy-yt/pydbsprocket-data-indexers.git
+```
 
 ### DataReader Class
 - Supports dot notation (`row.title`) and key access (`row['title']`)
@@ -27,12 +38,6 @@ This package adds named field access without sacrificing the underlying tuple pe
 - Python >= 3.13
 - pydbsprocket
 - ujson >= 5.12.1
-
-## Installation
-
-```bash
-pip install git+https://github.com/the-code-guy-yt/pydbsprocket-data-indexers.git
-```
 
 ## Examples
 
